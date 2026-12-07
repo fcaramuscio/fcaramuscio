@@ -1,19 +1,7 @@
 <!-- PROFILE IMAGE: upload your image to the repository under assets/profile.png -->
-<p align="center">
-  <img src="assets/profile.png" width="160" style="border-radius: 50%;" alt="Francesco Caramuscio"/>
-</p>
-
 <h1 align="center">Francesco Caramuscio</h1>
 
 <h3 align="center">AI Engineer | Cybersecurity Engineer</h3>
-
-<p align="center">
-  <img src="https://cdn.simpleicons.org/github/181717" width="18" />
-  <a href="https://github.com/fcaramuscio">fcaramuscio</a>
-  &nbsp;&nbsp;|&nbsp;&nbsp;
-  <img src="https://cdn.simpleicons.org/gmail/EA4335" width="18" />
-  <a href="mailto:f.caramuscio01@gmail.com">Email</a>
-</p>
 
 ---
 
