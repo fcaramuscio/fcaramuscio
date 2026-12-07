@@ -5,7 +5,7 @@
 
 <h1 align="center">Francesco Caramuscio</h1>
 
-<h3 align="center">AI Engineer | Cybersecurity | Machine Learning</h3>
+<h3 align="center">AI Engineer | Cybersecurity Engineer</h3>
 
 <p align="center">
   <a href="https://github.com/fcaramuscio">
