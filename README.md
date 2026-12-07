@@ -8,12 +8,11 @@
 <h3 align="center">AI Engineer | Cybersecurity Engineer</h3>
 
 <p align="center">
-  <a href="https://github.com/fcaramuscio">
-    <img src="https://img.shields.io/badge/GitHub-fcaramuscio-181717?style=for-the-badge&logo=github" />
-  </a>
-  <a href="mailto:f.caramuscio01@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Contact%20me-blue?style=for-the-badge&logo=gmail&logoColor=white" />
-  </a>
+  <img src="https://cdn.simpleicons.org/github/181717" width="18" />
+  <a href="https://github.com/fcaramuscio">fcaramuscio</a>
+  &nbsp;&nbsp;|&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/gmail/EA4335" width="18" />
+  <a href="mailto:f.caramuscio01@gmail.com">Email</a>
 </p>
 
 ---
@@ -124,9 +123,3 @@ Istituto Tecnico Economico A. Olivetti | September 2016 – July 2020
 
 - Italian — Native
 - English — B2 Upper Intermediate
-
----
-
-<p align="center">
-  <i>Building intelligent systems, exploring cybersecurity, and turning research into practical engineering solutions.</i>
-</p>
